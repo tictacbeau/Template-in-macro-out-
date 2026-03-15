@@ -1,0 +1,20 @@
+# Template-in-Macro-Out dependencies
+# Install with: pip install -r requirements.txt
+
+# Excel file handling
+openpyxl>=3.1.0
+xlrd==1.2.0          # xls support (2.x dropped xls, keep 1.2.0)
+pandas>=2.0.0
+
+# HTML-as-XLS parsing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Fuzzy column name matching
+rapidfuzz>=3.0.0
+
+# Folder monitoring
+watchdog>=3.0.0
+
+# PyInstaller for building portable exe (dev only)
+pyinstaller>=6.0.0
