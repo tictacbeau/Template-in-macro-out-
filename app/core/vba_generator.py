@@ -248,7 +248,7 @@ def _write_transformed_value(cr: str, src_val: str, transform: str, indent: str)
         L += [
             f"{indent}On Error Resume Next",
             f"{indent}{cr}.Value = CDate({src_val})",
-            f'{indent}{cr}.NumberFormat = "mm/dd/yyyy"",',
+            f'{indent}{cr}.NumberFormat = "mm/dd/yyyy"',
             f"{indent}If Err.Number <> 0 Then",
             f"{indent}    {cr}.Value = {src_val}",
             f"{indent}    Err.Clear",
